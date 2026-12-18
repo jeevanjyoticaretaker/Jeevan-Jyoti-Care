@@ -1,0 +1,3 @@
+document.querySelectorAll('.menu-toggle').forEach(button=>{button.addEventListener('click',()=>{const nav=document.querySelector('.nav');const open=nav.classList.toggle('open');button.setAttribute('aria-expanded',String(open));});});
+document.querySelectorAll('#year').forEach(el=>el.textContent=new Date().getFullYear());
+const form=document.getElementById('enquiry-form');if(form){form.addEventListener('submit',e=>{e.preventDefault();const data=new FormData(form);const message=`Hello Jeevan Jyoti Care Taker, my name is ${data.get('name')}. I am enquiring about: ${data.get('service')}. ${data.get('message')}`;window.open('https://wa.me/916204443014?text='+encodeURIComponent(message),'_blank');});}
